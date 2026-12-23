@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goldan Studio | Print Online</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/">GOLDAN <span>STUDIO</span></a><a class="admin-link" href="/admin">Admin</a></header>
+<main class="container">
+  <section class="hero">
+    <div><p class="eyebrow">YOUR LOCAL PRINTING PARTNER</p><h1>Print documents.<br><span>Skip the waiting.</span></h1>
+    <p class="muted">Upload your files, choose print settings and collect your order from Goldan Studio.</p></div>
+    <div class="hero-mark">GS<small>PRINT • COPY • DESIGN</small></div>
+  </section>
+  <form id="orderForm" class="panel">
+    <div class="step-title"><span>01</span><div><h2>Upload documents</h2><p>PDF, JPG, PNG or WEBP · Maximum 8 files · 15 MB each</p></div></div>
+    <label class="upload-box" for="documents"><span class="upload-icon">＋</span><b>Choose files</b><small>Tap to browse your phone</small><input id="documents" name="documents" type="file" accept=".pdf,.jpg,.jpeg,.png,.webp" multiple required></label>
+    <div id="fileList" class="file-list"></div>
+    <div class="step-title"><span>02</span><div><h2>Print settings</h2><p>Choose how you want your documents printed.</p></div></div>
+    <div class="choice-grid">
+      <label class="choice"><input type="radio" name="printType" value="bw" checked><b>Black & White</b><small>₹2 / page (sample rate)</small></label>
+      <label class="choice"><input type="radio" name="printType" value="colour"><b>Colour</b><small>₹10 / page (sample rate)</small></label>
+      <label class="choice"><input type="radio" name="printType" value="aadhaar"><b>Aadhaar Print</b><small>₹5 / print (sample rate)</small></label>
+    </div>
+    <div class="form-grid">
+      <label>Print sides<select name="sides"><option value="single">Single side</option><option value="both">Front & back</option></select></label>
+      <label>Copies<input name="copies" type="number" min="1" max="100" value="1"></label>
+    </div>
+    <div class="step-title"><span>03</span><div><h2>Your details</h2><p>We’ll use these details to identify your order.</p></div></div>
+    <div class="form-grid">
+      <label>Name<input name="customerName" placeholder="Your name" required maxlength="80"></label>
+      <label>Phone number<input name="phone" type="tel" placeholder="Mobile number" maxlength="20"></label>
+    </div>
+    <label>Notes (optional)<textarea name="notes" rows="3" placeholder="Any special instructions..."></textarea></label>
+    <div class="notice">Final price will be confirmed at the shop after checking your files and page count.</div>
+    <button class="primary-btn" type="submit" id="submitBtn">Place print order <span>→</span></button>
+    <p id="message" class="message" aria-live="polite"></p>
+  </form>
+  <footer>© Goldan Studio · Printing, photocopy & document services</footer>
+</main>
+<script src="/customer.js"></script>
+</body></html>

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Goldan Studio Admin</title><link rel="stylesheet" href="/style.css"></head>
+<body><header class="topbar"><a class="brand" href="/">GOLDAN <span>STUDIO</span></a><a class="admin-link" href="/">Customer site</a></header>
+<main class="container admin-container"><section class="admin-head"><p class="eyebrow">WORKSPACE</p><h1>Order <span>dashboard</span></h1><p class="muted">Manage customer print orders and shop rates.</p></section>
+<section id="loginPanel" class="panel narrow"><h2>Admin login</h2><label>Admin password<input id="password" type="password" placeholder="Enter admin password"></label><button id="loginBtn" class="primary-btn">Login →</button><p id="loginMessage" class="message"></p></section>
+<section id="dashboard" hidden>
+<div class="toolbar"><h2>Orders</h2><button id="refreshBtn" class="secondary-btn">Refresh</button></div>
+<div id="orders" class="orders-list"></div>
+<section class="panel rates"><h2>Print rates (₹)</h2><div class="form-grid"><label>Black & White<input id="rateBw" type="number" min="0"></label><label>Colour<input id="rateColour" type="number" min="0"></label><label>Aadhaar<input id="rateAadhaar" type="number" min="0"></label></div><button id="saveRates" class="primary-btn">Save rates</button><p id="rateMessage" class="message"></p></section>
+</section></main><script src="/admin.js"></script></body></html>
